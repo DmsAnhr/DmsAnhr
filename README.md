@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=F7B32B&center=true&vCenter=true&width=560&lines=if+something+annoys+me%2C+I+build+a+tool+for+it.;something+always+annoys+me." />
 </p>
 
-I'm a developer from Malang, Indonesia 🇮🇩. My `~/Projects/A-Play` folder has 40-something projects in it, and most of them started because I wanted:
+I'm a developer from Malang, Indonesia 🇮🇩. My `~/A-Play` folder has 40-something projects in it, and most of them started because I wanted:
 
 - a video player nicer than QuickTime → [**OrbitPlayer**](https://github.com/DmsAnhr/OrbitPlayer-video)
 - all my chat apps in one window → [**SosmedHub**](https://github.com/DmsAnhr/SosmedHub)
